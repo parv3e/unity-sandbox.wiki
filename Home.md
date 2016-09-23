@@ -16,6 +16,14 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
   * Single waypoint
   * Multiple waypoints
   * Looping waypoints
+ * Walk
+ * Run
+* AI
+ * Wander
+ * Patrol
+ * Fight
+ * Keep at range
+ * Flee
 * Physical Fight system
  * Close range combat
  * Long range combat
@@ -23,7 +31,7 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 * Resource gathering system
 * Skill gain system
 * Stat gain system
-* AI
+* Spawning system
 
 ## Game Lore
 
@@ -46,7 +54,7 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
  * Cold
  * Poison
 
-## Entity Instances
+### Entity Instances
 
 ### Resources (by skill)
 * Mining
