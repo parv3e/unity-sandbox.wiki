@@ -16,13 +16,13 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
   * Multiple waypoints
   * Looping waypoints
 * Physical Fight system
+ * Close range combat
+ * Long range combat
 * Magic system
 * Resource gathering system
 * Skill gain system
 * Stat gain system
 * AI
-
-## UI
 
 ## Game Lore
 
@@ -30,6 +30,7 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 * Props
  * Vulnerability
  * IsAlive
+ * Weight
 * Statistics
  * Strength
  * Dexterity
