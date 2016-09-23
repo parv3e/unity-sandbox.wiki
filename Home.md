@@ -1,6 +1,6 @@
 # Getting familiar with Unity again
 
-Objective: The aim is to create something resembling Ultima Online in terms of game mechanics. Single player sandbox. Ascetics welcome but not crucial.
+Objective: The aim is to create something resembling Ultima Online in terms of game mechanics. Single player sandbox. Esthetics welcome but not crucial.
 
 ## General
 * Game manager
