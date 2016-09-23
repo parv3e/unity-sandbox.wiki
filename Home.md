@@ -5,6 +5,7 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 ## General
 * Game manager
 * Player camera
+* Player controller
 
 ## GUI
 * Info system
@@ -44,6 +45,8 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
  * Fire
  * Cold
  * Poison
+
+## Entity Instances
 
 ### Resources (by skill)
 * Mining
