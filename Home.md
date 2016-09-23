@@ -1,10 +1,13 @@
 # Getting familiar with Unity again
 
-Objective: The aim is to create something resembling Ultima Online in terms of game mechanics. Single player sandbox. World and content initially built with primitives, basic models at a later stage.
+Objective: The aim is to create something resembling Ultima Online in terms of game mechanics. Single player sandbox. Ascetics welcome but not crucial.
 
 ## General
 * Game manager
 * Player camera
+
+## GUI
+* Info system
 
 ## Game Mechanics
 * Movement
@@ -17,6 +20,9 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 * Resource gathering system
 * Skill gain system
 * Stat gain system
+* AI
+
+## UI
 
 ## Game Lore
 
@@ -32,6 +38,11 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
  * Melee
  * Mining
  * Smelting
+* Resistances
+ * Physical
+ * Fire
+ * Cold
+ * Poison
 
 ### Resources (by skill)
 * Mining
