@@ -6,6 +6,7 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 * Game manager
 * Player camera
 * Player controller
+* Player animation
 
 ## GUI
 * Info system
