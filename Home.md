@@ -4,9 +4,9 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 
 ## General
 * Game manager
-* Player camera
+* **Player camera**: implemented, bug
 * Player controller
-* Player animation
+* **Player animation**: implemented, basic, based on Mixamo beta model and animations.
 
 ## GUI
 * Info system
@@ -14,8 +14,8 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 ## Game Mechanics
 * Movement
  * Waypoints
-  * Single waypoint
-  * Multiple waypoints
+  * **Single waypoint**: implemented
+  * **Multiple waypoints**: implemented
   * Looping waypoints
  * Walk
  * Run
