@@ -18,7 +18,7 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
   * **Multiple waypoints**: implemented
   * Looping waypoints
  * Walk
- * Run
+ * **Run**: default, implemented
 * AI
  * Wander
  * Patrol
