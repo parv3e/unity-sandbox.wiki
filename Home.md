@@ -4,7 +4,7 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 
 ## General
 * Game manager
-* **Player camera**: implemented, bug
+* **Player camera**: implemented
 * Player controller
 * **Player animation**: implemented, basic, based on Mixamo beta model and animations.
 
