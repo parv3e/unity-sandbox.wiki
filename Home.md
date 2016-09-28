@@ -57,6 +57,7 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
  * Poison
 
 ### Entity Instances
+* Zombie
 
 ### Resources (by skill)
 * Mining
