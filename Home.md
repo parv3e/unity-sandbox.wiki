@@ -33,6 +33,7 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 * Skill gain system
 * Stat gain system
 * Spawning system
+* Item selection
 
 ## Game Lore
 
