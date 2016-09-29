@@ -9,7 +9,8 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 * **Player animation**: implemented, basic, based on Mixamo beta model and animations.
 
 ## GUI
-* Info system
+* Selected item system
+* Character info
 
 ## Game Mechanics
 * Movement
