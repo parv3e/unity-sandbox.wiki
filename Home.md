@@ -24,8 +24,10 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
  * Wander
  * Patrol
  * Fight
- * Keep at range
- * Flee
+  * Approach
+  * Hit
+  * Keep at range
+  * Flee
 * Physical Fight system
  * Close range combat
  * Long range combat
