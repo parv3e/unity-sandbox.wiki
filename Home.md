@@ -11,6 +11,7 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 ## GUI
 * Selected item system
 * Character info
+* Overhead logs
 
 ## Game Mechanics
 * Movement
