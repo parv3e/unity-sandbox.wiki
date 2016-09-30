@@ -38,6 +38,8 @@ Objective: The aim is to create something resembling Ultima Online in terms of g
 * Stat gain system
 * Spawning system
 * Item selection
+* Long distance journey
+  * Portals / Moongates / Stargates
 
 ## Game Lore
 
